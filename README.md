@@ -198,9 +198,10 @@ TUN 网卡反复创建/销毁、网卡热插拔后，Windows 的性能计数器�
 ## 许可与合规
 
 - 本项目代码：**GPL-3.0**（见 `LICENSE`）——因为内嵌的 sing-box 采用 GPLv3，分发需遵循同一许可
-- [sing-box](https://github.com/SagerNet/sing-box)：GPLv3（TUN 数据面）
-- Wintun（WireGuard LLC）：虚拟网卡驱动
-- Qt for Python / PySide6：LGPLv3
+- [sing-box](https://github.com/SagerNet/sing-box) **1.14.8**：GPL-3.0，未修改，源码可从上游 `v1.14.8` 标签获取（发行版内提供书面源码提供声明）
+- Wintun（WireGuard LLC）：GPL-2.0 + 链接例外，随 sing-box 分发
+- Qt for Python / PySide6 6.12.1：LGPL-3.0，动态链接，可解包替换
+- 完整清单与合规说明见 [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md)
 
 ## 免责声明
 
