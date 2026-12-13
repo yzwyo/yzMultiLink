@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 470" width="980" height="470" font-family="Segoe UI, Microsoft YaHei, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B3B45"/>
+      <stop offset="100%" stop-color="#14808C"/>
+    </linearGradient>
+    <linearGradient id="amber" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#E8A33D"/>
+      <stop offset="100%" stop-color="#F2C14E"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#8A9BA1"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#E8A33D"/>
+    </marker>
+  </defs>
+
+  <rect width="980" height="470" rx="16" fill="#F7FAFA"/>
+  <text x="34" y="42" font-size="19" font-weight="700" fill="#0B3B45">yzMultiLink · 数据通路 / Data Path</text>
+  <text x="34" y="64" font-size="12.5" fill="#6B7C82">按连接分摊，单条 TCP 连接不拆分 · Per-connection scheduling, a single TCP stream stays on one link</text>
+
+  <!-- 应用层 -->
+  <rect x="30" y="92" width="150" height="150" rx="12" fill="#FFFFFF" stroke="#D6E2E4"/>
+  <text x="105" y="118" font-size="13" font-weight="600" fill="#0B3B45" text-anchor="middle">应用 Apps</text>
+  <text x="105" y="142" font-size="11.5" fill="#6B7C82" text-anchor="middle">浏览器 / Steam</text>
+  <text x="105" y="162" font-size="11.5" fill="#6B7C82" text-anchor="middle">游戏 / 下载器</text>
+  <text x="105" y="182" font-size="11.5" fill="#6B7C82" text-anchor="middle">系统更新</text>
+  <text x="105" y="214" font-size="10.5" fill="#9AAEB3" text-anchor="middle">HTTP / SOCKS5 / 裸 IP</text>
+
+  <!-- 入口两条路径 -->
+  <rect x="228" y="92" width="196" height="66" rx="10" fill="#EAF6F7" stroke="#9FD3D9"/>
+  <text x="244" y="115" font-size="12.5" font-weight="600" fill="#14808C">系统代理 System Proxy</text>
+  <text x="244" y="136" font-size="11" fill="#4C6A70">127.0.0.1:7890（自动设置 / 退出还原）</text>
+
+  <rect x="228" y="176" width="196" height="66" rx="10" fill="#FFFFFF" stroke="#D6E2E4"/>
+  <text x="244" y="199" font-size="12.5" font-weight="600" fill="#0B3B45">网卡模式 TUN</text>
+  <text x="244" y="220" font-size="11" fill="#4C6A70">MultiLink → sing-box → 7890</text>
+
+  <!-- 聚合引擎 -->
+  <rect x="470" y="92" width="200" height="150" rx="12" fill="url(#brand)"/>
+  <text x="570" y="120" font-size="13.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">聚合引擎</text>
+  <text x="570" y="139" font-size="11" fill="#BFE4E8" text-anchor="middle">Aggregation Engine</text>
+  <text x="570" y="164" font-size="11" fill="#DDF1F3" text-anchor="middle">加权轮询（平滑）</text>
+  <text x="570" y="183" font-size="11" fill="#DDF1F3" text-anchor="middle">失败熔断 / 目标不可达</text>
+  <text x="570" y="202" font-size="11" fill="#DDF1F3" text-anchor="middle">健康分自动权重</text>
+  <text x="570" y="221" font-size="11" fill="#DDF1F3" text-anchor="middle">同源出口识别</text>
+
+  <!-- 链路 -->
+  <rect x="716" y="86" width="230" height="46" rx="9" fill="#FFFFFF" stroke="#D6E2E4"/>
+  <text x="732" y="106" font-size="12" font-weight="600" fill="#0B3B45">以太网 Gigabit</text>
+  <text x="732" y="122" font-size="10.5" fill="#6B7C82">Realtek 2.5GbE · 192.168.2.13</text>
+
+  <rect x="716" y="144" width="230" height="46" rx="9" fill="#FFFFFF" stroke="#D6E2E4"/>
+  <text x="732" y="164" font-size="12" font-weight="600" fill="#0B3B45">Wi-Fi 6</text>
+  <text x="732" y="180" font-size="10.5" fill="#6B7C82">MT7922 · 192.168.0.12</text>
+
+  <rect x="716" y="202" width="230" height="46" rx="9" fill="#FFFFFF" stroke="#D6E2E4"/>
+  <text x="732" y="222" font-size="12" font-weight="600" fill="#0B3B45">手机 USB / 5G</text>
+  <text x="732" y="238" font-size="10.5" fill="#6B7C82">RNDIS · 10.198.164.x</text>
+
+  <!-- 箭头 -->
+  <path d="M180 150 H 224" stroke="#8A9BA1" stroke-width="1.6" fill="none" marker-end="url(#arrow)"/>
+  <path d="M180 172 C 200 172 200 209 224 209" stroke="#8A9BA1" stroke-width="1.6" fill="none" marker-end="url(#arrow)"/>
+  <path d="M424 125 H 466" stroke="#8A9BA1" stroke-width="1.6" fill="none" marker-end="url(#arrow)"/>
+  <path d="M424 209 H 466" stroke="#8A9BA1" stroke-width="1.6" fill="none" marker-end="url(#arrow)"/>
+  <path d="M670 118 H 712" stroke="#8A9BA1" stroke-width="1.6" fill="none" marker-end="url(#arrow)"/>
+  <path d="M670 167 H 712" stroke="#8A9BA1" stroke-width="1.6" fill="none" marker-end="url(#arrow)"/>
+  <path d="M670 216 H 712" stroke="#8A9BA1" stroke-width="1.6" fill="none" marker-end="url(#arrow)"/>
+
+  <!-- 互联网 -->
+  <rect x="716" y="262" width="230" height="34" rx="17" fill="#0B3B45"/>
+  <text x="831" y="284" font-size="12" font-weight="600" fill="#FFFFFF" text-anchor="middle">互联网 Internet</text>
+
+  <!-- 同源聚合专区 -->
+  <rect x="30" y="300" width="660" height="140" rx="12" fill="#FFF8EC" stroke="#F0CE8E"/>
+  <text x="50" y="326" font-size="13" font-weight="700" fill="#8A6316">同源聚合 · Same-Egress Aggregation</text>
+  <text x="50" y="348" font-size="11.5" fill="#8A6316">两条链路共用同一个公网出口时（例：1000M 有线 + 866M 无线共用 2000M 宽带），默认只让其中一条参与，避免"假叠加"。</text>
+  <text x="50" y="368" font-size="11.5" fill="#8A6316">勾选「允许同源聚合」后两条可同时参与——它们是同一根宽带的两个可用通道，合起来能吃掉这根宽带的上限。</text>
+  <text x="50" y="392" font-size="11" fill="#A98332">识别依据：出口公网 IP + 网关 MAC；判定为同源时增益不虚报，界面会标注「备份」或「共享出口」。</text>
+  <circle cx="652" cy="330" r="6" fill="url(#amber)"/>
+
+  <text x="716" y="326" font-size="10.5" fill="#8A9BA1">出口 IP 示例</text>
+  <text x="716" y="344" font-size="11" fill="#4C6A70">以太网 203.0.113.11</text>
+  <text x="716" y="362" font-size="11" fill="#4C6A70">Wi-Fi  198.51.100.12</text>
+  <text x="716" y="386" font-size="10.5" fill="#8A9BA1">不同出口 = 真叠加</text>
+</svg>

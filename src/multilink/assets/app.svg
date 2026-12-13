@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 256 256" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <linearGradient id="bgTeal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0"   stop-color="#12525F"/>
+      <stop offset="0.5" stop-color="#0B3340"/>
+      <stop offset="1"   stop-color="#061A22"/>
+    </linearGradient>
+    <linearGradient id="bgNavy" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0"   stop-color="#16293F"/>
+      <stop offset="0.55" stop-color="#0C1828"/>
+      <stop offset="1"   stop-color="#070D16"/>
+    </linearGradient>
+    <linearGradient id="bgBright" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0"   stop-color="#2EE0F2"/>
+      <stop offset="0.55" stop-color="#12A5BE"/>
+      <stop offset="1"   stop-color="#0B6E8A"/>
+    </linearGradient>
+    <linearGradient id="armCyan" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#9BF6FF"/>
+      <stop offset="1" stop-color="#22C3EC"/>
+    </linearGradient>
+    <linearGradient id="armAmber" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE08A"/>
+      <stop offset="1" stop-color="#FF9A1F"/>
+    </linearGradient>
+    <linearGradient id="armMint" gradientUnits="userSpaceOnUse" x1="46" y1="0" x2="150" y2="0">
+      <stop offset="0" stop-color="#8CFFE0"/>
+      <stop offset="1" stop-color="#2BE0B0"/>
+    </linearGradient>
+    <linearGradient id="trunk" gradientUnits="userSpaceOnUse" x1="0" y1="128" x2="0" y2="200">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#C6F3FF"/>
+    </linearGradient>
+    <radialGradient id="hubGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0"   stop-color="#35D8FF" stop-opacity="0.55"/>
+      <stop offset="0.55" stop-color="#35D8FF" stop-opacity="0.16"/>
+      <stop offset="1"   stop-color="#35D8FF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0"    stop-color="#FFFFFF" stop-opacity="0.13"/>
+      <stop offset="0.45" stop-color="#FFFFFF" stop-opacity="0.02"/>
+      <stop offset="1"    stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="9"/>
+    </filter>
+    <filter id="drop" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="5" stdDeviation="6" flood-color="#02202B" flood-opacity="0.45"/>
+    </filter>
+    <clipPath id="tile"><rect width="256" height="256" rx="58"/></clipPath>
+  </defs>
+  <g clip-path="url(#tile)">
+    <rect width="256" height="256" fill="url(#bgTeal)"/>
+    <circle cx="128" cy="124" r="128" fill="url(#hubGlow)"/><g filter="url(#soft)" opacity="0.55">
+    <path d="M66 54 L128 124" stroke="url(#armCyan)"
+          stroke-width="30" stroke-linecap="round"/>
+    <path d="M190 54 L128 124" stroke="url(#armAmber)"
+          stroke-width="30" stroke-linecap="round"/>
+    <path d="M128 124 L128 200" stroke="url(#trunk)"
+          stroke-width="40" stroke-linecap="round"/>
+    <circle cx="128" cy="124" r="24" fill="#FFFFFF"/></g>
+    <path d="M66 54 L128 124" stroke="url(#armCyan)"
+          stroke-width="30" stroke-linecap="round"/>
+    <path d="M190 54 L128 124" stroke="url(#armAmber)"
+          stroke-width="30" stroke-linecap="round"/>
+    <path d="M128 124 L128 200" stroke="url(#trunk)"
+          stroke-width="40" stroke-linecap="round"/>
+    <circle cx="128" cy="124" r="24" fill="#FFFFFF"/><circle cx="128" cy="124" r="34" fill="none" stroke="#5FE6FF" stroke-opacity="0.34" stroke-width="3"/>
+    <rect width="256" height="256" fill="url(#sheen)"/>
+    <rect x="1.5" y="1.5" width="253" height="253" rx="56.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="3"/>
+  </g></svg>

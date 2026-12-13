@@ -1,0 +1,25 @@
+# 构建与运行产物（不入库）
+build/
+dist/
+*.spec
+run/
+客户端/
+备份/
+图/
+开发工具/_tools/
+开发工具/build/
+开发工具/build_setup/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 系统 / 编辑器
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
