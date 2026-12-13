@@ -172,7 +172,6 @@ yzMultiLink/
 ├─ 测试/                   112 项自动化用例 + 真实流量脚本
 ├─ 开发工具/               打包脚本、版本信息
 ├─ 安装器/                 NSIS 安装脚本
-├─ 开发文档/               需求说明书、优化记录
 ├─ docs/                   README 用图与截图
 ├─ requirements.txt
 └─ run_app.py              源码入口
