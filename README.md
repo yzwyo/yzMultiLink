@@ -13,6 +13,9 @@
 
 **中文** | [English](#english)
 
+> 作者 / Author：**yzwyo** · 仓库 / Repo：https://github.com/yzwyo/yzMultiLink · 首次发布 2026-12-13
+> 依据 GPL-3.0，fork 与改名都可以，但请保留 `NOTICE`、`LICENSE` 与源码中的版权声明（详见 [NOTICE](NOTICE)）。
+
 把手上已有的多条网络，合成一条更快、更稳的通道。
 
 一台电脑常同时插着好几条网络：千兆有线、Wi-Fi 6、手机 USB 共享（5G）。但绝大多数软件只会用**其中一条**。

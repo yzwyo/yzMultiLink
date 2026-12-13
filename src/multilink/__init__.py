@@ -7,6 +7,10 @@ import sys
 from pathlib import Path
 
 __version__ = "1.8.5"
+__author__ = "yzwyo"
+__source__ = "https://github.com/yzwyo/yzMultiLink"
+__license__ = "GPL-3.0-or-later"
+__copyright__ = "Copyright (C) 2026 yzwyo"
 APP_NAME = "yzMultiLink"
 APP_ID = "yzMultiLink"
 APP_DESC = "多链路聚合"

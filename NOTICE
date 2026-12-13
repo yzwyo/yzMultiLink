@@ -1,0 +1,42 @@
+yzMultiLink — 多链路聚合客户端
+Copyright (C) 2026 yzwyo
+https://github.com/yzwyo/yzMultiLink
+
+本程序是自由软件：你可以依据自由软件基金会发布的 GNU 通用公共许可证
+（第 3 版或你选择的任何更新版本）条款重新分发和/或修改它。
+
+本程序基于“希望它有用”的目的分发，但不提供任何担保，甚至不提供适销性
+或特定用途适用性的默示担保。详见 `LICENSE` 中的 GNU GPL v3 全文。
+
+────────────────────────────────────────────────────────
+
+来源与署名 / Attribution
+
+- 作者 / Author：yzwyo
+- 原始仓库 / Original repository：https://github.com/yzwyo/yzMultiLink
+- 首次发布 / First release：2026-12-13（tag `v1.8.5`）
+
+如果你 fork、改名或二次分发本项目（无论是否修改），依据 GPL-3.0 第 5 条，
+你必须保留：
+
+1. 本 `NOTICE` 文件与 `LICENSE` 文件；
+2. 源码中各文件的版权与许可声明（SPDX 标识、`__author__` / `__source__` 常量）；
+3. 界面上「关于」页中指向原始仓库的链接。
+
+你可以修改代码、更换程序名称与图标，但**不得删除或隐藏上述署名与来源信息**，
+也不得声称本项目的原始作者是你。
+
+────────────────────────────────────────────────────────
+
+This program is free software: you can redistribute it and/or modify it under
+the terms of the GNU General Public License as published by the Free Software
+Foundation, either version 3 of the License, or (at your option) any later version.
+
+This program is distributed in the hope that it will be useful, but WITHOUT ANY
+WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A
+PARTICULAR PURPOSE. See the GNU General Public License in `LICENSE` for details.
+
+If you fork or redistribute this project under a different name, you must keep
+this NOTICE, the LICENSE file, the copyright headers in the sources, and the
+link to the original repository shown on the About page. Renaming is allowed;
+removing attribution is not.

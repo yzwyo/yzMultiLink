@@ -86,7 +86,8 @@ def make_logger():
 def main(argv=None) -> int:
     args = _parse(argv if argv is not None else sys.argv[1:])
     if args.version:
-        print(f"{APP_NAME} {__version__}")
+        from multilink import __author__, __source__
+        print(f"{APP_NAME} {__version__}  ·  {__author__}  ·  {__source__}")
         return 0
 
     if args.selfcheck_json:
